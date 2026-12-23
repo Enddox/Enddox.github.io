@@ -1,0 +1,1 @@
+import{S as e}from"./index-D3PQueHM.js";var t=e();function n({id:e,checked:n,onChange:r,children:i}){return t.jsxs(`label`,{className:`switch`,htmlFor:e,children:[t.jsx(`input`,{id:e,type:`checkbox`,checked:n,onChange:e=>r(e.target.checked)}),t.jsx(`span`,{className:`track`,"aria-hidden":`true`}),i]})}export{n as t};

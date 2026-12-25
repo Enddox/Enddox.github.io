@@ -1,1 +1,0 @@
-import{D as e,O as t}from"./index-UaaRrjhn.js";var n=t(e(),1);function r(e){n.useEffect(()=>{document.title=e},[e])}export{r as t};
